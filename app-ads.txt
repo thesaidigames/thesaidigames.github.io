@@ -1,0 +1,3 @@
+google.com, pub-1550377852296199, DIRECT, f08c47fec0942fa0
+ironsource.com, 24628e7c5, DIRECT
+unityads.com, 6006148, DIRECT, 96cabb5fbdde37a7
